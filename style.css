@@ -53,3 +53,26 @@ button,a{touch-action:manipulation}
   transform: none !important;
   visibility: visible !important;
 }
+
+
+
+/* FINAL VISIBILITY FIX */
+.hero-copy .reveal,
+.hero-photo-frame,
+.hero-photo-frame.reveal-scale,
+.event-card,
+.event-card.reveal,
+.event-card .event-date,
+.event-card .event-details {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+  filter: none !important;
+}
+
+.hero-photo-frame .hero-photo {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
