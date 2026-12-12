@@ -44,3 +44,12 @@ button,a{touch-action:manipulation}
   .event-date{grid-template-columns:1fr auto 1fr;gap:7px}
   .site-footer{justify-content:center;text-align:center}
 }
+
+
+/* Fix: Always show hero photo and event details */
+.hero-photo-frame.reveal-scale,
+.event-card.reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+}
